@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greebert Lee Amado | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <nav>
+      <h2 class="logo">Greebert Lee Amado</h2>
+
+      <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+
+      <div class="hero-box">
+
+        <img src="amado.jpg" class="profile">
+
+        <h1>Greebert Lee Amado</h1>
+
+        <p>Computer Science Student</p>
+
+        <button onclick="scrollProjects()">View My Work</button>
+
+      </div>
+
+    </section>
+
+
+
+    <section id="about">
+
+      <h2>About Me</h2>
+
+      <p>
+      I am a Computer Science student who enjoys learning technology and improving
+      my programming skills. I like exploring new experiences, playing games,
+      and working on creative projects that help me grow and learn more about
+      technology and innovation.
+      </p>
+
+    </section>
+
+    <section id="projects">
+
+      <h2>My Projects</h2>
+
+      <div class="projects">
+
+        <div class="card" onclick="openModal('p1')">
+          <h3>Entreprenuiral Mind</h3>
+        </div>
+
+        <div class="card" onclick="openModal('p2')">
+          <h3>Multimedia</h3>
+        </div>
+
+        <div class="card" onclick="openModal('p3')">
+         <h3>Embedded Systems</h3>
+        </div>
+
+        <div class="card" onclick="openModal('p4')">
+          <h3>Intermediate Programming</h3>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: greebertlee43@gmail.com </p>
+      <p>Phone: 09544491770</p>
+    </section>
+
+    <div id="p1" class="modal">
+
+      <span onclick="closeModal('p1')">&times;</span>
+
+      <div class="modal-content">
+        <div class="modal-content">
+          <video controls>
+            <source src="vid1.mp4" type="video/mp4">
+          </video>
+          <p>Video Pitching in Entreprenuiral mind</p>
+        </div>
+
+
+      </div>
+
+    </div>
+
+
+    <div id="p2" class="modal">
+
+      <span onclick="closeModal('p2')">&times;</span>
+
+      <div class="modal-content">
+
+        <img src="multi1.jpg">
+        <p>Multimedia editing project.</p>
+
+        <img src="multi2.jpg">
+        <p>Graphic design activity.</p>
+
+      </div>
+
+    </div>
+
+
+    <div id="p3" class="modal">
+
+      <span onclick="closeModal('p3')">&times;</span>
+
+      <div class="modal-content">
+
+        <img src="embedded.jpg">
+        <p>Embedded setup.</p>
+
+        <img src="embedded2.jpg">
+        <p>Microcontroller testing.</p>
+
+      </div>
+
+    </div>
+
+    <div id="p4" class="modal">
+
+      <span onclick="closeModal('p4')">&times;</span>
+
+      <div class="modal-content">
+
+        <img src="inter.jpg">
+        <p>Final project in our Intermediate Programming</p>
+
+      </div>
+
+    </div>
+
+
+    <footer>
+
+    © 2026 Greebert Lee Amado
+
+    </footer>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
+
